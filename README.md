@@ -58,7 +58,7 @@ My projects span AI learning platforms, LLM reliability tools, and developer aut
 
 <a href="mailto:sumanydv615@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 [<img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white">](https://www.facebook.com/ydv.smn)
-[<img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white">](http://www.instagram.com/__suman.py)
+[<img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white">](http://www.instagram.com/ydv___suman)
 [<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white">](https://www.linkedin.com/in/suman-ydv)
 [<img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white">](https://discord.com/users/ydv__suman_10449)
 
