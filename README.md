@@ -64,17 +64,32 @@ My projects span AI learning platforms, LLM reliability tools, and developer aut
 
 ---
 
-###  GitHub Analytics & Activity
+### GitHub Analytics & Activity
 
 <table>
   <tr>
-    <td>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ydv-Suman&theme=dark&hide_border=true&ring=0891b2&fire=0891b2&currStreakLabel=0891b2&mode=weekly" alt="GitHub Streak" />
+    <td width="50%" align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ydv-Suman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=jupyter%20notebook"
+    alt="Most Used Languages"
+    width="100%"
+  />
+</td>
+    <td width="50%" align="center">
+      <img
+        src="https://github-readme-streak-stats.herokuapp.com/?user=Ydv-Suman&theme=tokyonight&hide_border=true&ring=0891b2&fire=0891b2&currStreakLabel=0891b2&mode=weekly"
+        alt="GitHub Streak"
+        width="100%"
+      />
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ydv-Suman&theme=tokyonight" alt="GitHub Profile Summary Card" />
+    <td colspan="2" align="center">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ydv-Suman&theme=tokyonight"
+        alt="GitHub Profile Summary Card"
+        width="100%"
+      />
     </td>
   </tr>
 </table>
